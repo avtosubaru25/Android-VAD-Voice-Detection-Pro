@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Android VAD</string>
+    <string name="vad_silero">VAD Silero</string>
+    <string name="vad_webrtc">VAD WebRTC</string>
+    <string name="vad_yamnet">VAD Yamnet</string>
+    <string name="speech_detected">Speech detected!</string>
+    <string name="noise_detected">Noise detected!</string>
+    <string name="press_button_to_start">Press button to start VAD!</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="sample_rate">Sample Rate:</string>
+    <string name="modelType">Model:</string>
+    <string name="frame_size">Frame Size:</string>
+    <string name="mode">Mode:</string>
+    <string name="open">Open</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="delete">Delete</string>
+    <string name="no_recordings">No recordings yet</string>
+    
+    <!-- API Settings -->
+    <string name="api_settings_title">API Settings</string>
+    <string name="openai_section">OpenAI</string>
+    <string name="openrouter_section">OpenRouter</string>
+    <string name="bitrix_section">Bitrix24</string>
+    <string name="api_key_hint">API Key</string>
+    <string name="test_connection">Test Connection</string>
+    <string name="balance">Balance: $0.00</string>
+    <string name="summary_model">Summary Model</string>
+    <string name="test_model">Test Model</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings">Settings</string>
+    <string name="transcribe">Transcribe</string>
+    <string name="summary">Summary</string>
+    <string name="bitrix">Bitrix24</string>
+    
+    <!-- Summary Models -->
+    <string-array name="summary_models">
+        <item>gpt-4o-mini ($0.15/1M tokens) ⭐⭐⭐⭐⭐</item>
+        <item>gpt-4o ($5.00/1M tokens) ⭐⭐⭐⭐⭐</item>
+        <item>gpt-3.5-turbo ($0.50/1M tokens) ⭐⭐⭐⭐</item>
+        <item>claude-3-haiku ($0.25/1M tokens) ⭐⭐⭐⭐</item>
+        <item>claude-3-sonnet ($3.00/1M tokens) ⭐⭐⭐⭐⭐</item>
+        <item>llama-3.1-8b-instruct ($0.07/1M tokens) ⭐⭐⭐</item>
+        <item>llama-3.1-70b-instruct ($0.59/1M tokens) ⭐⭐⭐⭐</item>
+    </string-array>
+    
+    <string-array name="summary_model_values">
+        <item>gpt-4o-mini</item>
+        <item>gpt-4o</item>
+        <item>gpt-3.5-turbo</item>
+        <item>anthropic/claude-3-haiku</item>
+        <item>anthropic/claude-3-sonnet</item>
+        <item>meta-llama/llama-3.1-8b-instruct</item>
+        <item>meta-llama/llama-3.1-70b-instruct</item>
+    </string-array>
+    
+    <!-- Task Management Arrays -->
+    <string-array name="priority_options">
+        <item>Высокий</item>
+        <item>Средний</item>
+        <item>Низкий</item>
+    </string-array>
+    
+    <string-array name="status_options">
+        <item>Ожидает</item>
+        <item>В работе</item>
+        <item>Выполнено</item>
+    </string-array>
+</resources>

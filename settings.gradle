@@ -1,0 +1,6 @@
+plugins {
+    // Enables automatic JDK downloads for requested toolchains (e.g., Kotlin jvmToolchain(8))
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+}
+include ':example', ':webrtc', ':silero', ':yamnet'
+rootProject.name='android-vad'

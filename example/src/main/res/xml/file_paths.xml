@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Allow sharing files from app-specific external storage -->
+    <external-files-path name="external_files" path="." />
+    <!-- Allow sharing files from internal app storage (filesDir) -->
+    <files-path name="internal_files" path="." />
+    <!-- Allow sharing files from general external storage (e.g., /storage/emulated/0/) -->
+    <external-path name="external_root" path="." />
+</paths>

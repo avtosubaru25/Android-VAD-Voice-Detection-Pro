@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2z"/>
+    
+    <!-- Task/checklist icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,16.17L4.83,12l-1.42,1.41L9,19 21,7l-1.41,-1.41z"/>
+    
+    <!-- Small "B" for Bitrix -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,6h4c1.1,0 2,0.9 2,2v0c0,0.6 -0.4,1.1 -1,1.3c0.6,0.2 1,0.7 1,1.3v0c0,1.1 -0.9,2 -2,2H7V6z M8.5,7.5v1h2.5c0.3,0 0.5,-0.2 0.5,-0.5s-0.2,-0.5 -0.5,-0.5H8.5z M8.5,10v1.5H11c0.3,0 0.5,-0.2 0.5,-0.5s-0.2,-0.5 -0.5,-0.5H8.5z"/>
+</vector>

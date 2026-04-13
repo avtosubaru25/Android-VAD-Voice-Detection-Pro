@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+app/build/
+webrtc/build/
+silero/build/
+yamnet/build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.claude/
+.kotlin/
+
+# Secrets
+local.properties
+gradle.properties
+*.jks
+*.p12
+*.key
+*.pem
+google-services.json
+
+# Logs
+log.txt
+*.log
+
+# Misc
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx

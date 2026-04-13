@@ -1,0 +1,87 @@
+plugins {
+    id 'kotlin-kapt'
+    id 'kotlin-android'
+    id 'com.android.application'
+}
+
+android {
+    namespace "com.konovalov.vad.example"
+    compileSdk 34
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    defaultConfig {
+        applicationId "com.konovalov.vad.example"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // Expose OpenRouter API key from local.properties or environment to BuildConfig
+        def props = new Properties()
+        def lp = rootProject.file("local.properties")
+        if (lp.exists()) {
+            props.load(new FileInputStream(lp))
+        }
+        def OR_KEY = props.getProperty("OPENROUTER_API_KEY", System.getenv("OPENROUTER_API_KEY") ?: "YOUR_KEY_HERE")
+        buildConfigField 'String', 'OPENROUTER_API_KEY', '"' + OR_KEY + '"'
+
+        // Expose OpenAI API key similarly
+        def OA_KEY = props.getProperty("OPENAI_API_KEY", System.getenv("OPENAI_API_KEY") ?: "YOUR_KEY_HERE")
+        buildConfigField 'String', 'OPENAI_API_KEY', '"' + OA_KEY + '"'
+
+        // Optional: OpenAI Organization header support
+        // Reads from local.properties (OPENAI_ORG) or environment variable OPENAI_ORG; empty by default
+        def OA_ORG = props.getProperty("OPENAI_ORG", System.getenv("OPENAI_ORG") ?: "")
+        buildConfigField 'String', 'OPENAI_ORG', '"' + OA_ORG + '"'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlin {
+        jvmToolchain(8)
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation project(path: ':webrtc')
+    implementation project(path: ':silero')
+    implementation project(path: ':yamnet')
+
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.8.5'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.8.5'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
+    
+    implementation 'com.github.permissions-dispatcher:permissionsdispatcher:4.9.2'
+    kapt 'com.github.permissions-dispatcher:permissionsdispatcher-processor:4.9.2'
+    
+    // OkHttp for WebSocket connections
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    
+    // Gson for JSON handling
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
+    androidTestImplementation 'androidx.test.ext:junit-ktx:1.2.1'
+}
